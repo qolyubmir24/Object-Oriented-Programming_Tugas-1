@@ -1,28 +1,21 @@
-# Berkendar - Driving School Management System
+# Berkendar — Sistem Manajemen Sekolah Mengemudi (Java OOP)
 
-A comprehensive Java-based management application for driving schools. This system demonstrates practical implementation of Object-Oriented Programming with database integration for managing students, instructors, and driving lessons.
+Aplikasi konsol berbasis **Java** untuk tugas praktikum Pemrograman Berorientasi Objek yang memodelkan manajemen siswa, instruktur, jenis kendaraan, dan pelaksanaan ujian mengemudi.
 
-## Features
-- Student and instructor management
-- Lesson scheduling and tracking
-- Database integration for data persistence
-- User-friendly desktop interface
-- OOP design patterns and best practices
+## Struktur Paket (`src/berkendara`)
+- `berkendara.main` — `Main.java` sebagai titik masuk program
+- `berkendara.model` — `Student.java`, `Instructor.java`
+- `berkendara.vehicles` — `Vehicles.java`, `Motorcycle.java`, `Car.java`, `Bus.java`
+- `berkendara.exam` — `Exam.java`, `MotorcycleExam.java`, `CarExam.java`, `BusExam.java`
 
-## Tech Stack
-- **Language:** Java
-- **Database:** SQL-based (integrated with application)
-- **Concepts:** Object-Oriented Programming, Database Management
+## Konsep OOP yang Diterapkan
+- Enkapsulasi data siswa dan instruktur
+- Pewarisan dan polimorfisme pada hierarki kendaraan (`Vehicles`) dan jenis ujian (`Exam`)
 
-## How to Run
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/qolyubmir24/berkendar-driving-school-system.git
-   cd berkendar-driving-school-system
-   ```
-2. Open the project in your Java IDE (IntelliJ IDEA, NetBeans, Eclipse, or VS Code).
-3. Configure database settings if required.
-4. Run the main application class.
-
----
-*Created as part of the Object-Oriented Programming Lab Assignment at UPN "Veteran" Yogyakarta.*
+## Cara Menjalankan
+1. Buka proyek menggunakan **Apache NetBeans**, atau
+2. Kompilasi manual via terminal:
+```bash
+javac -d out $(find src -name "*.java")
+java -cp out berkendara.main.Main
+```
